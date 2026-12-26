@@ -1,21 +1,25 @@
-# Security Policy
+# Security policy
 
-## Supported Versions
+AI Car Wash is a personal project with no numbered releases. Only the latest code on `main` gets security fixes.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Report a vulnerability
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Please don't open a public issue. Report it privately instead:
 
-## Reporting a Vulnerability
+1. Go to the repository's [Security tab](https://github.com/IqbalAzhari24/AI-Car-Wash/security).
+2. Choose **Report a vulnerability**.
 
-Use this section to tell people how to report a vulnerability.
+Include:
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+- what the problem is and what someone could do with it
+- the steps to reproduce it
+- the page, endpoint or file affected
+
+One person maintains this project, so there is no guaranteed response time. If the report is confirmed, the fix goes to `main` and you'll be told in the report.
+
+## Testing rules
+
+- Run the app on your own computer for testing. Don't test against the live demo.
+- Don't access or change other people's data.
+- Don't run load or denial-of-service tests against the live demo.
+- Report problems in Gemini, ToyyibPay, Render or Cloudflare to those companies.
