@@ -15,6 +15,8 @@
 	<description/>
 	<properties>
 		<java.version>21</java.version>
+		<!-- Spring Boot 3.4.1 pins 1.20.4, which recent Docker versions refuse. Remove once Boot manages 1.21.4 or later. -->
+		<testcontainers.version>1.21.4</testcontainers.version>
 	</properties>
 	<dependencies>
 		<dependency>
